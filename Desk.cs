@@ -85,7 +85,7 @@ partial class Desk : Window
         Title = System.Reflection.Assembly.GetExecutingAssembly().GetName().Name;
         testing = args.FirstOrDefault() == "--test";
         if (testing) {
-            var tests = Directory.CreateDirectory(Path.GetFullPath(Path.Combine(AppsRoot, "..", "Tests")));
+            var tests = Directory.CreateDirectory(Path.Combine(Environment.CurrentDirectory, "Tests", Title + "-" + Guid.NewGuid().ToString("N")));
             Directory.SetCurrentDirectory(tests.FullName);
         }
         bool shelf = Title == "DropZone";

@@ -2,7 +2,17 @@
 
 Control per-app volume and save mixes for each Windows audio output.
 
+## Download
+
+[![Download Mixdown for Windows x64](download.svg)](https://github.com/Yung1sclan/Mixdown/releases/latest/download/Mixdown.exe)
+
+Download `Mixdown.exe` and run it on Windows 10 (2004 or later) or Windows 11 x64. .NET is included. The executable is unsigned.
+
+[Release notes and SHA-256](https://github.com/Yung1sclan/Mixdown/releases/latest)
+
 ## Build and run
+
+To reproduce the portable build, run `./publish.ps1` with the .NET 8 SDK in PowerShell 7. The result is `bin/Mixdown.exe`.
 
 Use Windows 10 (2004 or newer) or Windows 11, the .NET 8 SDK and PowerShell 7. Run `./build.ps1` from the repository root.
 
